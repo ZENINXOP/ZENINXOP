@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <!-- Telegram - @ZENINXOP -->
+  <title id="title">ZENINXOP — Android developer</title>
+  <desc id="desc">Android apps, Java and native development. Telegram - @ZENINXOP.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#102c39"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#background)"/>
+  <path d="M870 0 610 320M1050 0 790 320M1230 0 970 320" stroke="#234558" stroke-width="1" opacity="0.65"/>
+  <circle cx="1160" cy="90" r="135" fill="none" stroke="#5eead4" stroke-opacity="0.12" stroke-width="30"/>
+  <rect x="64" y="61" width="44" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="144" fill="#f1f5f9" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="3">ZENINXOP</text>
+  <text x="68" y="195" fill="#a9c3d2" font-family="Segoe UI,Arial,sans-serif" font-size="25">Android apps. Java &amp; native development.</text>
+  <text x="68" y="262" fill="#5eead4" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="1">BUILD · EXPLORE · SHARE</text>
+  <rect x="940" y="200" width="276" height="68" rx="14" fill="#0b1726" stroke="#315262"/>
+  <text x="966" y="227" fill="#91a9ba" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">LET'S CONNECT</text>
+  <text x="966" y="251" fill="#e2f8f3" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600">@ZENINXOP</text>
+</svg>
